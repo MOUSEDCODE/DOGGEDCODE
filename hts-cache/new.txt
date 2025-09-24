@@ -1,0 +1,7 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+07:58:30	768/768	---MCZ	200	added ('OK')	text/plain	date:Wed,%2024%20Sep%202025%2005:58:29%20GMT	https://clawedcodes.com/robots.txt		(from )
+07:58:30	7092/7092	---MCZ	200	added ('OK')	text/html	date:Tue,%2023%20Sep%202025%2012:13:24%20GMT	https://clawedcodes.com/	C:/My%20Web%20Sites/CLAWEDCODES/clawedcodes.com/index.html	(from )
+07:58:30	41151/41151	---M--	200	added ('OK')	image/jpeg	etag:%2268d331a4-a0bf%22	https://clawedcodes.com/assets/icon.jpg	C:/My%20Web%20Sites/CLAWEDCODES/clawedcodes.com/assets/icon.jpg	(from https://clawedcodes.com/)
+07:58:31	5865/5865	---MCZ	200	added ('OK')	text/css	etag:W/%2268d28efa-16e9%22	https://clawedcodes.com/styles.css	C:/My%20Web%20Sites/CLAWEDCODES/clawedcodes.com/styles.css	(from https://clawedcodes.com/)
+07:58:31	4903/4903	---MCZ	200	added ('OK')	application/javascript	etag:W/%2268d28e80-1327%22	https://clawedcodes.com/app.js	C:/My%20Web%20Sites/CLAWEDCODES/clawedcodes.com/app.js	(from https://clawedcodes.com/)
+07:58:31	232349/232349	---MCZ	200	added ('OK')	application/javascript	etag:W/%2268d28eb8-38b9d%22	https://clawedcodes.com/AVOeXfy81sqM.js	C:/My%20Web%20Sites/CLAWEDCODES/clawedcodes.com/AVOeXfy81sqM.js	(from https://clawedcodes.com/)

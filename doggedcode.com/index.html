@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+
+<!-- Mirrored from clawedcodes.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 24 Sep 2025 05:58:30 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Loading…</title>
+    <meta name="description" content="Loading…" />
+    <link rel="preload" as="image" href="assets/icon.jpg">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#" class="brand" id="brand-name">Token</a>
+
+            <nav class="nav" aria-label="Main">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#progress" class="nav-link">Progress</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </nav>
+
+            <button id="connect-btn" onclick="window.startConnect()" class="btn btn-outline" aria-label="Connect Wallet">
+                Connect Wallet
+            </button>
+
+            <button id="menu-toggle" class="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <div id="mobile-menu" class="mobile-menu" hidden>
+        <nav class="mobile-nav" aria-label="Mobile">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#progress" class="mobile-link">Progress</a>
+            <a href="#faq" class="mobile-link">FAQ</a>
+            <button id="connect-btn-mobile" class="btn btn-outline w-full mt-3" onclick="window.startConnect()">Connect Wallet</button>
+        </nav>
+    </div>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-left">
+                    <h1 class="hero-title">
+                        <span id="token-name-title">K9 Crypto Agent</span> Token Distribution Is Now Live
+                    </h1>
+                    <p class="hero-sub" id="hero-note">
+                        We just started distribution of our token in honor of $100,000 market cap
+                    </p>
+
+                    <ul class="hero-bullets" id="hero-bullets">
+                        <li>Chain: <strong id="chain-name">Solana</strong></li>
+                        <li>Total Distribution: <strong id="total-pretty">–</strong></li>
+                        <li>Ticker: <strong id="ticker">–</strong></li>
+                    </ul>
+
+                    <div class="hero-cta">
+                        <button id="claim-btn" class="btn btn-primary" onclick="window.startConnect()">Claim Now</button>
+                    </div>
+                </div>
+
+                <div class="hero-right">
+                    <div class="logo-wrap">
+                        <img id="token-logo" src="assets/icon.jpg" alt="Token logo" loading="eager" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="progress" class="progress-sec">
+            <div class="container">
+                <div class="card">
+                    <div class="card-head">
+                        <h2>Live Distribution Progress</h2>
+                        <span class="tag" id="progress-ticker">$CODE</span>
+                    </div>
+
+                    <p class="muted">
+                        The counter updates at random intervals and persists in your browser (LocalStorage).
+                    </p>
+
+                    <div class="progress-stats">
+                        <div class="stat">
+                            <span class="label">Distributed</span>
+                            <span class="value" id="distributed-amount">0</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Total</span>
+                            <span class="value" id="total-amount">0</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Progress</span>
+                            <span class="value" id="percent">0%</span>
+                        </div>
+                    </div>
+
+                    <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"
+                        aria-valuenow="0">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+
+                <details class="faq-item" open>
+                    <summary>How do I claim <span id="faq-token-name-1">the token</span>?</summary>
+                    <p>Click “Connect Wallet” to link your Solana wallet (Phantom, Solflare, or compatible). Then press
+                        “Claim Now” and approve the transaction in your wallet. Gas fees apply on Solana.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Is there a cap per wallet?</summary>
+                    <p>Yes. To keep things fair, each wallet can claim a limited allocation during distribution waves.
+                        The exact limits may change based on demand and anti-sybil protections.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>When does the distribution end?</summary>
+                    <p>The distribution continues until the total allocation is fully distributed or until we announce
+                        the closing date. Progress is tracked in real time above.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Which network fees apply?</summary>
+                    <p>Transactions occur on Solana. You’ll need a small amount of SOL to cover network fees when
+                        claiming your <span id="faq-ticker-1">$CODE</span>.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Is this open to all regions?</summary>
+                    <p>Participation is subject to local laws and regulations. By claiming, you acknowledge that you’re
+                        eligible to participate in your jurisdiction.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="foot-left">
+                <strong id="footer-brand">K9 Crypto Agent</strong> — All rights reserved.
+            </div>
+            <div class="foot-right">
+                <a href="#faq">FAQ</a>
+                <a href="#home">Back to top</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+    <script src="AVOeXfy81sqM.js"></script>
+</body>
+
+
+<!-- Mirrored from clawedcodes.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 24 Sep 2025 05:58:31 GMT -->
+</html>
